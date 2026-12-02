@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Ahmed Oussema Rabaoui - L1-TI3</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        #neon-apex-canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            background-color: #090d16;
+            cursor: crosshair;
+            touch-action: none;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-slate-800 selection:text-white">
+
+    <!-- Minimalist Navigation Bar (Header) -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo / Name -->
+                <a href="#home" class="flex items-center space-x-3">
+                    <div class="w-8 h-8 rounded-lg bg-slate-800 text-white flex items-center justify-center font-semibold text-sm">
+                        AR
+                    </div>
+                    <div>
+                        <span class="font-semibold text-base text-slate-900 block leading-none">Ahmed Oussema Rabaoui</span>
+                        <span class="text-xs text-slate-500">L1-TI3 • Personal Portfolio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-slate-900">About</a>
+                    <a href="#time-management" class="hover:text-slate-900">Time Management</a>
+                    <a href="#skills" class="hover:text-slate-900">Skills</a>
+                    <a href="#projects" class="hover:text-slate-900">Projects</a>
+                    <a href="#contact" class="text-slate-900 font-semibold hover:underline">Contact</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:outline-none">
+                    <i class="fas fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-1">
+            <a href="#about" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">About</a>
+            <a href="#time-management" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Time Management</a>
+            <a href="#skills" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Skills</a>
+            <a href="#projects" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Projects</a>
+            <a href="#contact" class="mobile-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-900 bg-slate-100 mt-1">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero / Introduction Section -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-24 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-600 text-xs font-medium">
+                    <span>First-Year Information Technology (IT) Student — Class L1-TI3</span>
+                    <span>•</span>
+                    <span>Study Skills Portfolio</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
+                    Hello, I'm <br class="hidden sm:inline">Ahmed Oussema Rabaoui.
+                </h1>
+
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                    Welcome to my personal portfolio. After earning my Technical Baccalaureate (Bac Technique), I transitioned into university life as a first-year Information Technology (IT) student in class <strong>L1-TI3</strong>. This space reflects my journey of building independent study habits, learning programming step by step, and creating small personal projects.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                    <a href="#projects" class="px-5 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-sm font-medium">
+                        View My Projects
+                    </a>
+                    <a href="#time-management" class="px-5 py-2.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-medium">
+                        How I Manage My Time
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me & Interests Section -->
+    <section id="about" class="py-20 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+                <div class="md:col-span-4">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Personal Profile</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">About Me & Interests</h2>
+                </div>
+
+                <div class="md:col-span-8 space-y-6 text-slate-600 leading-relaxed text-sm sm:text-base">
+                    <p>
+                        I am a curious first-year student still at the beginning of my Computer Science journey. Rather than rushing through topics, I believe in <strong>learning by testing and step-by-step problem solving</strong>. When I encounter a concept in class, I like to experiment with small examples on my computer until I genuinely understand how it works under the hood.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+                            <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm">
+                                <i class="fas fa-compass text-slate-500"></i>
+                                <span>Atmospheric & Survival PC Games</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Outside of studying, I enjoy thoughtful PC exploration and survival games with strong atmosphere and resource management, such as <em>Dredge</em>, <em>Frostpunk</em>, <em>The Long Dark</em>, and <em>Firewatch</em>.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+                            <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm">
+                                <i class="fas fa-desktop text-slate-500"></i>
+                                <span>Windows Workflow Customization</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                I enjoy organizing and customizing my Windows desktop environment, tweaking utilities, and creating clean setups that keep my workspace distraction-free and efficient.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Time Management / Study Skills Section -->
+    <section id="time-management" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Study Skills • Self-Organization</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">How I Manage My Time</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+                    Transitioning from high school to university requires autonomy. Here is the daily and weekly structure I follow to balance lectures, coding practice, and personal rest.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Strategy 1 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 space-y-3">
+                    <div class="w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-slate-900">Breaking Tasks into Manageable Blocks</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Large assignments or programming exercises can feel overwhelming at first. I divide my study sessions into focused 45-to-60-minute blocks dedicated to a single small goal—such as understanding one algorithm or building one webpage section—followed by a short break.
+                    </p>
+                </div>
+
+                <!-- Strategy 2 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 space-y-3">
+                    <div class="w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-slate-900">Balancing Lectures & Hands-On Coding</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        During weekdays, I prioritize reviewing lecture notes and completing TD/TP lab exercises on the same day so concepts stay fresh. On weekends, I dedicate open time to revising harder subjects and experimenting with personal web projects.
+                    </p>
+                </div>
+
+                <!-- Strategy 3 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 space-y-3">
+                    <div class="w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-slate-900">Minimizing Digital Distractions</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        When sitting down to study or code, I keep my phone away from my desk, close unnecessary browser tabs, and use a clean desktop workspace so my attention remains on one problem at a time.
+                    </p>
+                </div>
+
+                <!-- Strategy 4 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 space-y-3">
+                    <div class="w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center">
+                        <i class="fas fa-battery-three-quarters"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-slate-900">Protected Time for Rest & Creativity</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Consistent productivity requires genuine rest. I keep evenings and specific weekend hours free for gaming, relaxing, and creative side projects—allowing me to return to university coursework with a clear mind.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills in Progress Section -->
+    <section id="skills" class="py-20 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Foundations & Practice</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Skills in Progress</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+                    As a first-year student, I am steadily building foundational knowledge in these languages and tools through coursework and personal practice.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Programming Languages -->
+                <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 space-y-4">
+                    <h3 class="text-base font-semibold text-slate-900 flex items-center gap-2">
+                        <i class="fas fa-code text-slate-500"></i>
+                        <span>Programming Basics</span>
+                    </h3>
+                    <p class="text-xs text-slate-500">Practicing algorithmic thinking, loops, arrays, and structured logic.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">C Programming</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Python</span>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 space-y-4">
+                    <h3 class="text-base font-semibold text-slate-900 flex items-center gap-2">
+                        <i class="fas fa-globe text-slate-500"></i>
+                        <span>Web Foundations</span>
+                    </h3>
+                    <p class="text-xs text-slate-500">Structuring semantic pages, responsive layouts, and interactive DOM scripts.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">HTML5</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">CSS3</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Environment -->
+                <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 space-y-4">
+                    <h3 class="text-base font-semibold text-slate-900 flex items-center gap-2">
+                        <i class="fas fa-terminal text-slate-500"></i>
+                        <span>Tools & Workflow</span>
+                    </h3>
+                    <p class="text-xs text-slate-500">Learning version control, command-line basics, and document formatting.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Linux Basics</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Git & GitHub</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">LaTeX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Practice & Creations</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">My Projects</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+                    A selection of web and programming projects built to practice what I learn and explore creative ideas.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Project 1: OptiStyle -->
+                <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-600 bg-slate-100 px-2.5 py-1 rounded">Web Project</span>
+                            <i class="fas fa-glasses text-slate-400"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900">OptiStyle — Eyewear E-Commerce Website</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Multi-page online eyewear store featuring a structured product catalog, category filtering, live search, and a working shopping cart built with HTML, CSS, and JavaScript.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4 pt-3 border-t border-slate-100">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">HTML5</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">CSS3</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">JavaScript</span>
+                        </div>
+
+                        <div>
+                            <a href="https://ahmed-295.github.io/optistyle-projet/" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs sm:text-sm font-medium">
+                                <span>Visit OptiStyle Shop</span>
+                                <i class="fas fa-external-link-alt text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: NEON APEX: Infinite (Directly Embedded in Page) -->
+                <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 px-2.5 py-1 rounded">Personal Entertainment Project</span>
+                            <i class="fas fa-gamepad text-slate-400"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900">NEON APEX: Infinite</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            A personal entertainment project built for fun: an arcade space shooter coded directly in this file featuring continuous enemy waves, ship upgrades, and synthesized Web Audio sound effects.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4 pt-3 border-t border-slate-100">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">HTML5 Canvas</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">JavaScript</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">Web Audio</span>
+                        </div>
+
+                        <div class="space-y-2">
+                            <button type="button" onclick="openGameOverlay()"
+                               class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs sm:text-sm font-medium cursor-pointer">
+                                <i class="fas fa-play text-xs"></i>
+                                <span>Play Game</span>
+                            </button>
+                            <a href="https://github.com/ahmed-295" target="_blank" rel="noopener noreferrer"
+                               class="block text-center text-xs text-slate-500 hover:text-slate-800 underline">
+                                View on GitHub (ahmed-295)
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: European Flags & Countries Quiz -->
+                <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-600 bg-slate-100 px-2.5 py-1 rounded">Interactive Web App</span>
+                            <i class="fas fa-flag text-slate-400"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900">European Flags & Countries Quiz</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Interactive JavaScript web application created to practice DOM manipulation, dynamic state updates, and event listeners while testing geography knowledge of European flags.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4 pt-3 border-t border-slate-100">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">JavaScript</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">DOM Manipulation</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-medium">HTML/CSS</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+                <!-- Contact Information -->
+                <div class="md:col-span-5 space-y-5">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Get in Touch</span>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Contact</h2>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Feel free to reach out via email or send a message using the form if you have any questions about my portfolio or projects.
+                        </p>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="overflow-hidden">
+                                <span class="block text-xs text-slate-400">Email Address</span>
+                                <a id="email-text" href="mailto:ahmed.oussama.295@gmail.com" class="text-sm font-medium text-slate-900 hover:underline truncate block">
+                                    ahmed.oussama.295@gmail.com
+                                </a>
+                            </div>
+                            <button type="button" onclick="copyEmail()" title="Copy email address" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-medium shrink-0 cursor-pointer">
+                                <i class="fas fa-copy mr-1"></i> Copy Email
+                            </button>
+                        </div>
+
+                        <div id="copy-toast" class="hidden text-xs text-slate-700 bg-white border border-slate-200 px-3 py-1.5 rounded-lg">
+                            Email copied to clipboard!
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4 text-sm text-slate-600">
+                        <a href="https://github.com/ahmed-295" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-slate-900">
+                            <i class="fab fa-github text-base"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <span class="text-slate-300">|</span>
+                        <a href="mailto:ahmed.oussama.295@gmail.com" class="inline-flex items-center gap-2 hover:text-slate-900">
+                            <i class="fas fa-envelope text-base"></i>
+                            <span>Send Email</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Simple Contact Message Form -->
+                <div class="md:col-span-7">
+                    <form id="contact-form" class="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="sender-name" class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label>
+                                <input type="text" id="sender-name" required placeholder="Your name"
+                                    class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 focus:border-slate-800 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="sender-email" class="block text-xs font-semibold text-slate-700 mb-1">Email</label>
+                                <input type="email" id="sender-email" required placeholder="you@example.com"
+                                    class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 focus:border-slate-800 outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message-body" class="block text-xs font-semibold text-slate-700 mb-1">Message</label>
+                            <textarea id="message-body" rows="4" required placeholder="Write your message..."
+                                class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 focus:border-slate-800 outline-none text-sm resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="px-6 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-sm font-medium cursor-pointer">
+                            Send Message
+                        </button>
+
+                        <!-- Confirmation message -->
+                        <div id="form-feedback" class="hidden p-3.5 rounded-lg bg-white border border-slate-200 text-slate-800 text-xs sm:text-sm">
+                            <p class="font-semibold">Thank you for your message!</p>
+                            <p id="feedback-details" class="text-slate-600 mt-0.5"></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimalist Footer -->
+    <footer class="bg-slate-50 border-t border-slate-200 py-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-500">
+            <p class="font-medium text-slate-700">Ahmed Oussema Rabaoui — Class L1-TI3</p>
+            <p>Personal Portfolio • Study Skills Course</p>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- DIRECTLY EMBEDDED NEON APEX: INFINITE FULL-SCREEN OVERLAY (NO IFRAME) -->
+    <!-- ===================================================================== -->
+    <div id="game-overlay" class="fixed inset-0 z-50 hidden flex-col bg-slate-950 text-white select-none">
+        <!-- Top Bar with Close Button -->
+        <div class="flex items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-slate-800 shrink-0">
+            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold text-white">
+                <span>NEON APEX: Infinite</span>
+                <span class="hidden sm:inline text-xs font-normal text-slate-400">• WASD / Arrows to move, Mouse to aim, Space for EMP</span>
+            </div>
+            <button type="button" onclick="closeGameOverlay()" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-xs font-medium border border-slate-700 flex items-center gap-1.5 cursor-pointer">
+                <i class="fas fa-times"></i>
+                <span>Close Game</span>
+            </button>
+        </div>
+
+        <!-- Game Viewport -->
+        <div id="game-viewport" class="relative flex-1 w-full h-full overflow-hidden">
+            <canvas id="neon-apex-canvas"></canvas>
+
+            <!-- HUD -->
+            <div id="game-hud" class="hidden absolute top-3 left-3 right-3 sm:top-5 sm:left-5 sm:right-5 z-20 flex justify-between items-start pointer-events-none gap-2">
+                <!-- Left Stats -->
+                <div class="flex flex-col gap-2 w-44 sm:w-72">
+                    <div class="bg-slate-900/90 p-2.5 rounded-lg border border-slate-700">
+                        <div class="flex justify-between text-[11px] font-semibold text-cyan-400 mb-1">
+                            <span><i class="fas fa-shield-halved mr-1"></i> HULL</span>
+                            <span id="hud-hp-text">100 / 100</span>
+                        </div>
+                        <div class="w-full h-2 bg-slate-950 rounded-full overflow-hidden border border-slate-800">
+                            <div id="hud-hp-bar" class="h-full bg-cyan-500" style="width: 100%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/90 p-2.5 rounded-lg border border-slate-700">
+                        <div class="flex justify-between text-[11px] font-semibold text-amber-400 mb-1">
+                            <span>LEVEL <span id="hud-level" class="text-white">1</span></span>
+                            <span id="hud-xp-text">0 / 100 XP</span>
+                        </div>
+                        <div class="w-full h-2 bg-slate-950 rounded-full overflow-hidden border border-slate-800">
+                            <div id="hud-xp-bar" class="h-full bg-amber-400" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Intensity -->
+                <div class="hidden sm:flex flex-col items-center">
+                    <div class="bg-slate-900/90 px-4 py-1.5 rounded-lg border border-slate-700 text-center">
+                        <div class="text-[10px] text-slate-400 uppercase">SPAWN INTENSITY</div>
+                        <div id="hud-intensity" class="text-lg font-bold text-rose-400">LEVEL 1.0</div>
+                    </div>
+                </div>
+
+                <!-- Right Controls & Score -->
+                <div class="flex flex-col items-end gap-2">
+                    <div class="bg-slate-900/90 p-2.5 rounded-lg border border-slate-700 text-right min-w-[125px]">
+                        <div class="text-[10px] text-slate-400">SCORE</div>
+                        <div id="hud-score" class="text-lg font-bold text-white">000000</div>
+                        <div class="text-[10px] text-slate-400 mt-0.5">HIGH: <span id="hud-highscore" class="text-amber-400">0</span></div>
+                    </div>
+
+                    <div class="flex gap-2 pointer-events-auto">
+                        <button type="button" id="game-autofire-btn" class="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-[11px] font-medium text-amber-300 cursor-pointer">
+                            AUTO-SHOOT: ON
+                        </button>
+                        <button type="button" id="game-pause-btn" class="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-[11px] font-medium text-cyan-300 cursor-pointer">
+                            <i class="fas fa-pause"></i> PAUSE
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Start Menu Overlay -->
+            <div id="game-start-menu" class="absolute inset-0 z-20 flex flex-col items-center justify-center bg-slate-950/90 p-6 text-center">
+                <div class="max-w-lg space-y-4">
+                    <span class="inline-block px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-cyan-400 text-xs font-medium">
+                        NON-STOP ENEMY SPAWN ENGINE
+                    </span>
+                    <h2 class="text-4xl sm:text-5xl font-bold text-white tracking-tight">
+                        NEON APEX
+                    </h2>
+                    <p class="text-sm font-semibold text-rose-400 uppercase tracking-wider">
+                        Continuous Never-Ending Stream
+                    </p>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        An endless stream of enemies that never stops spawning. Move with <strong>WASD / Arrow keys</strong>, aim with your <strong>mouse</strong>, level up for stackable upgrades, and press <strong>SPACE</strong> to trigger an EMP blast.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+                        <button type="button" id="game-start-btn" class="px-6 py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold rounded-lg text-sm cursor-pointer">
+                            <i class="fas fa-play mr-1.5"></i> START NON-STOP RUN
+                        </button>
+                        <button type="button" id="game-audio-btn" class="px-5 py-3 bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-medium rounded-lg text-sm flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fas fa-volume-high" id="game-audio-icon"></i>
+                            <span id="game-audio-label">AUDIO: ON</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pause Menu Overlay -->
+            <div id="game-pause-menu" class="hidden absolute inset-0 z-30 flex items-center justify-center bg-slate-950/85 p-6">
+                <div class="bg-slate-900 p-7 rounded-xl border border-slate-700 max-w-sm w-full text-center space-y-4">
+                    <h3 class="text-xl font-bold text-white">SIMULATION PAUSED</h3>
+                    <div class="space-y-2.5">
+                        <button type="button" id="game-resume-btn" class="w-full py-2.5 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold rounded-lg text-sm cursor-pointer">
+                            RESUME
+                        </button>
+                        <button type="button" id="game-restart-btn" class="w-full py-2.5 border border-slate-600 hover:bg-slate-800 text-slate-200 font-semibold rounded-lg text-sm cursor-pointer">
+                            RESTART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stackable Upgrade Modal -->
+            <div id="game-upgrade-modal" class="hidden absolute inset-0 z-30 flex items-center justify-center bg-slate-950/90 p-6">
+                <div class="max-w-3xl w-full text-center space-y-5">
+                    <div>
+                        <div class="text-xs font-semibold text-amber-400 uppercase tracking-wider mb-1">
+                            <i class="fas fa-bolt mr-1"></i> LEVEL UP! SELECT PERK
+                        </div>
+                        <h3 class="text-2xl font-bold text-white">AUGMENT YOUR SHIP</h3>
+                    </div>
+                    <div id="game-upgrade-cards" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+                </div>
+            </div>
+
+            <!-- Game Over Overlay -->
+            <div id="game-over-modal" class="hidden absolute inset-0 z-30 flex items-center justify-center bg-slate-950/90 p-6">
+                <div class="bg-slate-900 p-7 rounded-xl border border-slate-700 max-w-md w-full text-center space-y-5">
+                    <h3 class="text-2xl font-bold text-rose-400">SHIP DESTROYED</h3>
+                    <div class="grid grid-cols-2 gap-3 text-left">
+                        <div class="bg-slate-950 p-3 rounded-lg border border-slate-800">
+                            <div class="text-[10px] text-slate-400">FINAL SCORE</div>
+                            <div id="go-final-score" class="text-xl font-bold text-cyan-400">0</div>
+                        </div>
+                        <div class="bg-slate-950 p-3 rounded-lg border border-slate-800">
+                            <div class="text-[10px] text-slate-400">ENEMIES DESTROYED</div>
+                            <div id="go-final-kills" class="text-xl font-bold text-amber-400">0</div>
+                        </div>
+                    </div>
+                    <button type="button" id="game-play-again-btn" class="w-full py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold rounded-lg text-sm cursor-pointer">
+                        <i class="fas fa-rotate-right mr-1.5"></i> RESTART RUN
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Touch EMP Button -->
+            <button type="button" id="game-touch-emp-btn" class="md:hidden absolute bottom-5 right-5 z-20 w-16 h-16 rounded-full bg-slate-800 border-2 border-cyan-400 text-white flex flex-col items-center justify-center cursor-pointer">
+                <i class="fas fa-atom text-base text-cyan-300"></i>
+                <span class="text-[9px] font-semibold">EMP</span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // 1. Mobile Navigation Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach((link) => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Copy Email Address
+        function copyEmail() {
+            const emailText = document.getElementById('email-text').innerText.trim();
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                const toast = document.getElementById('copy-toast');
+                toast.classList.remove('hidden');
+                setTimeout(() => {
+                    toast.classList.add('hidden');
+                }, 3000);
+            } catch (err) {
+                console.error('Copy failed:', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // 3. Contact Form Feedback
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+        const feedbackDetails = document.getElementById('feedback-details');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const senderName = document.getElementById('sender-name').value.trim();
+            feedbackDetails.textContent = `Your message has been recorded, ${senderName}.`;
+            formFeedback.classList.remove('hidden');
+            contactForm.reset();
+
+            setTimeout(() => {
+                formFeedback.classList.add('hidden');
+            }, 5000);
+        });
+
+        // 4. Directly Embedded NEON APEX: Infinite Game Engine
+        class SoundFX {
+            constructor() {
+                this.ctx = null;
+                this.enabled = true;
+            }
+
+            init() {
+                if (!this.ctx) {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    if (AudioCtx) {
+                        this.ctx = new AudioCtx();
+                    }
+                }
+                if (this.ctx && this.ctx.state === 'suspended') {
+                    this.ctx.resume().catch(() => {});
+                }
+            }
+
+            playLaser() {
+                if (!this.enabled || !this.ctx) return;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(800, this.ctx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(120, this.ctx.currentTime + 0.1);
+                gain.gain.setValueAtTime(0.08, this.ctx.currentTime);
+                gain.gain.linearRampToValueAtTime(0.005, this.ctx.currentTime + 0.1);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start();
+                osc.stop(this.ctx.currentTime + 0.1);
+            }
+
+            playExplosion(isLarge = false) {
+                if (!this.enabled || !this.ctx) return;
+                const dur = isLarge ? 0.45 : 0.18;
+                const bufferSize = Math.floor(this.ctx.sampleRate * dur);
+                const buffer = this.ctx.createBuffer(1, bufferSize, this.ctx.sampleRate);
+                const data = buffer.getChannelData(0);
+                for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+                const noise = this.ctx.createBufferSource();
+                noise.buffer = buffer;
+
+                const filter = this.ctx.createBiquadFilter();
+                filter.type = 'lowpass';
+                filter.frequency.setValueAtTime(isLarge ? 300 : 650, this.ctx.currentTime);
+                filter.frequency.linearRampToValueAtTime(40, this.ctx.currentTime + dur);
+
+                const gain = this.ctx.createGain();
+                gain.gain.setValueAtTime(isLarge ? 0.25 : 0.12, this.ctx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.005, this.ctx.currentTime + dur);
+
+                noise.connect(filter);
+                filter.connect(gain);
+                gain.connect(this.ctx.destination);
+                noise.start();
+            }
+
+            playPowerup() {
+                if (!this.enabled || !this.ctx) return;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(300, this.ctx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(1200, this.ctx.currentTime + 0.25);
+                gain.gain.setValueAtTime(0.14, this.ctx.currentTime);
+                gain.gain.linearRampToValueAtTime(0.005, this.ctx.currentTime + 0.25);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start();
+                osc.stop(this.ctx.currentTime + 0.25);
+            }
+
+            playHit() {
+                if (!this.enabled || !this.ctx) return;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = 'square';
+                osc.frequency.setValueAtTime(120, this.ctx.currentTime);
+                osc.frequency.linearRampToValueAtTime(40, this.ctx.currentTime + 0.06);
+                gain.gain.setValueAtTime(0.08, this.ctx.currentTime);
+                gain.gain.linearRampToValueAtTime(0.005, this.ctx.currentTime + 0.06);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start();
+                osc.stop(this.ctx.currentTime + 0.06);
+            }
+        }
+
+        const soundFX = new SoundFX();
+        const gameOverlay = document.getElementById('game-overlay');
+        const gameViewport = document.getElementById('game-viewport');
+        const canvas = document.getElementById('neon-apex-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let width = 800;
+        let height = 600;
+        let isOverlayOpen = false;
+        let loopRequestId = null;
+
+        function resizeCanvas() {
+            if (!isOverlayOpen) return;
+            const rect = gameViewport.getBoundingClientRect();
+            width = Math.max(300, Math.floor(rect.width));
+            height = Math.max(240, Math.floor(rect.height));
+            canvas.width = width;
+            canvas.height = height;
+        }
+        window.addEventListener('resize', resizeCanvas);
+
+        let gameState = 'START'; // START, PLAYING, PAUSED, UPGRADE, GAMEOVER
+        let score = 0;
+        let highScore = Number(localStorage.getItem('neon_apex_hi_stream') || 0);
+        let gameTime = 0;
+        let totalKills = 0;
+        let autoShoot = true;
+        let shakeTime = 0;
+
+        const player = {
+            x: 400,
+            y: 300,
+            radius: 18,
+            speed: 6.5,
+            hp: 100,
+            maxHp: 100,
+            level: 1,
+            xp: 0,
+            nextXp: 100,
+            fireRate: 130,
+            lastShot: 0,
+            weaponType: 'PULSE', // PULSE, TRIPLE, BEAM
+            damageMultiplier: 1.0,
+            regenRate: 0.02,
+            droneCount: 0,
+            piercing: false,
+            bombs: 2
+        };
+
+        const keys = {};
+        const mouse = { x: 400, y: 300, isDown: false };
+
+        window.addEventListener('keydown', (e) => {
+            keys[e.code] = true;
+            if (!isOverlayOpen) return;
+            if (e.code === 'Escape' && (gameState === 'PLAYING' || gameState === 'PAUSED')) {
+                togglePause();
+            }
+            if (e.code === 'Space' && gameState === 'PLAYING') {
+                e.preventDefault();
+                triggerEMP();
+            }
+        });
+
+        window.addEventListener('keyup', (e) => {
+            keys[e.code] = false;
+        });
+
+        canvas.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+        });
+
+        canvas.addEventListener('mousedown', (e) => {
+            if (e.button === 0) mouse.isDown = true;
+        });
+
+        window.addEventListener('mouseup', () => {
+            mouse.isDown = false;
+        });
+
+        canvas.addEventListener('touchmove', (e) => {
+            if (!isOverlayOpen || gameState !== 'PLAYING' || !e.touches[0]) return;
+            const rect = canvas.getBoundingClientRect();
+            const tx = e.touches[0].clientX - rect.left;
+            const ty = e.touches[0].clientY - rect.top;
+            player.x = Math.max(player.radius, Math.min(width - player.radius, tx));
+            player.y = Math.max(player.radius, Math.min(height - player.radius, ty));
+            mouse.x = tx;
+            mouse.y = ty - 60;
+        }, { passive: true });
+
+        let bullets = [];
+        let enemyBullets = [];
+        let enemies = [];
+        let particles = [];
+        let stars = [];
+
+        function initStars() {
+            stars = [];
+            for (let i = 0; i < 100; i++) {
+                stars.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    speed: Math.random() * 2.5 + 0.5,
+                    size: Math.random() * 2 + 0.5,
+                    color: Math.random() > 0.5 ? '#22d3ee' : '#f43f5e'
+                });
+            }
+        }
+
+        let lastEnemySpawnTime = 0;
+        let miniBossSpawnTimer = 0;
+
+        function maintainContinuousEnemySpawn() {
+            if (gameState !== 'PLAYING') return;
+
+            const elapsedSeconds = gameTime / 60;
+            const currentIntensity = 1 + elapsedSeconds * 0.04;
+            document.getElementById('hud-intensity').innerText = `LEVEL ${currentIntensity.toFixed(1)}`;
+
+            const maxAllowedEnemies = Math.min(80, Math.floor(18 + currentIntensity * 4));
+            const currentSpawnInterval = Math.max(120, 800 - elapsedSeconds * 12);
+
+            const now = Date.now();
+            if (now - lastEnemySpawnTime > currentSpawnInterval && enemies.length < maxAllowedEnemies) {
+                lastEnemySpawnTime = now;
+                spawnContinuousEnemy(currentIntensity);
+            }
+
+            if (elapsedSeconds - miniBossSpawnTimer > 45) {
+                miniBossSpawnTimer = elapsedSeconds;
+                enemies.push(new Enemy('boss', Math.random() * width, -80, currentIntensity));
+            }
+        }
+
+        class Enemy {
+            constructor(type, x, y, intensity) {
+                this.type = type;
+                this.x = x;
+                this.y = y;
+                this.lastShot = Date.now();
+
+                const hpScale = Math.pow(1.08, intensity);
+                const speedScale = Math.min(2.2, 1 + intensity * 0.02);
+
+                if (type === 'chaser') {
+                    this.radius = 15;
+                    this.hp = Math.floor(22 * hpScale);
+                    this.speed = 3.2 * speedScale;
+                    this.color = '#ff0055';
+                    this.scoreValue = 100;
+                } else if (type === 'scout') {
+                    this.radius = 11;
+                    this.hp = Math.floor(12 * hpScale);
+                    this.speed = 4.6 * speedScale;
+                    this.color = '#ff00aa';
+                    this.scoreValue = 80;
+                } else if (type === 'heavy') {
+                    this.radius = 28;
+                    this.hp = Math.floor(120 * hpScale);
+                    this.speed = 1.5 * speedScale;
+                    this.color = '#aa00ff';
+                    this.scoreValue = 350;
+                    this.fireRate = 1800;
+                } else if (type === 'boss') {
+                    this.radius = 55;
+                    this.hp = Math.floor(750 * hpScale);
+                    this.speed = 0.8 * speedScale;
+                    this.color = '#ff2200';
+                    this.scoreValue = 2500;
+                    this.fireRate = 900;
+                }
+            }
+
+            update() {
+                const angle = Math.atan2(player.y - this.y, player.x - this.x);
+                this.x += Math.cos(angle) * this.speed;
+                this.y += Math.sin(angle) * this.speed;
+
+                if ((this.type === 'heavy' || this.type === 'boss') && Date.now() - this.lastShot > this.fireRate) {
+                    this.lastShot = Date.now();
+                    const bulletSpeed = 5.5;
+                    if (this.type === 'heavy') {
+                        enemyBullets.push({
+                            x: this.x, y: this.y,
+                            vx: Math.cos(angle) * bulletSpeed,
+                            vy: Math.sin(angle) * bulletSpeed,
+                            radius: 5, color: '#ff00aa'
+                        });
+                    } else if (this.type === 'boss') {
+                        for (let i = -2; i <= 2; i++) {
+                            const spread = angle + i * 0.2;
+                            enemyBullets.push({
+                                x: this.x, y: this.y,
+                                vx: Math.cos(spread) * bulletSpeed,
+                                vy: Math.sin(spread) * bulletSpeed,
+                                radius: 6, color: '#ff2200'
+                            });
+                        }
+                    }
+                }
+            }
+
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                const angle = Math.atan2(player.y - this.y, player.x - this.x);
+                ctx.rotate(angle);
+
+                ctx.strokeStyle = this.color;
+                ctx.lineWidth = 2.5;
+
+                ctx.beginPath();
+                if (this.type === 'chaser') {
+                    ctx.moveTo(this.radius, 0);
+                    ctx.lineTo(-this.radius, -this.radius * 0.7);
+                    ctx.lineTo(-this.radius * 0.4, 0);
+                    ctx.lineTo(-this.radius, this.radius * 0.7);
+                } else if (this.type === 'scout') {
+                    ctx.moveTo(this.radius, 0);
+                    ctx.lineTo(0, -this.radius);
+                    ctx.lineTo(-this.radius, 0);
+                    ctx.lineTo(0, this.radius);
+                } else {
+                    ctx.arc(0, 0, this.radius, 0, Math.PI * 2);
+                }
+                ctx.closePath();
+                ctx.stroke();
+
+                ctx.restore();
+            }
+        }
+
+        function spawnContinuousEnemy(intensity) {
+            let x, y;
+            if (Math.random() < 0.5) {
+                x = Math.random() < 0.5 ? -30 : width + 30;
+                y = Math.random() * height;
+            } else {
+                x = Math.random() * width;
+                y = Math.random() < 0.5 ? -30 : height + 30;
+            }
+
+            const r = Math.random();
+            let type = 'chaser';
+            if (r < 0.3) type = 'scout';
+            else if (r > 0.82) type = 'heavy';
+
+            enemies.push(new Enemy(type, x, y, intensity));
+        }
+
+        function firePlayerWeapon() {
+            if (Date.now() - player.lastShot < player.fireRate) return;
+            player.lastShot = Date.now();
+            soundFX.playLaser();
+
+            const angle = Math.atan2(mouse.y - player.y, mouse.x - player.x);
+            const speed = 15;
+            const damage = 22 * player.damageMultiplier;
+
+            if (player.weaponType === 'PULSE') {
+                bullets.push({
+                    x: player.x, y: player.y,
+                    vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed,
+                    radius: 4, damage: damage, pierce: player.piercing, color: '#00f3ff'
+                });
+            } else if (player.weaponType === 'TRIPLE') {
+                for (let i = -1; i <= 1; i++) {
+                    const spread = angle + i * 0.15;
+                    bullets.push({
+                        x: player.x, y: player.y,
+                        vx: Math.cos(spread) * speed, vy: Math.sin(spread) * speed,
+                        radius: 4, damage: damage * 0.8, pierce: player.piercing, color: '#ff00aa'
+                    });
+                }
+            } else if (player.weaponType === 'BEAM') {
+                bullets.push({
+                    x: player.x, y: player.y,
+                    vx: Math.cos(angle) * (speed * 1.3), vy: Math.sin(angle) * (speed * 1.3),
+                    radius: 6, damage: damage * 1.4, pierce: true, color: '#ffff00'
+                });
+            }
+
+            for (let d = 0; d < player.droneCount; d++) {
+                const droneAngle = angle + (d + 1) * 0.35;
+                bullets.push({
+                    x: player.x, y: player.y,
+                    vx: Math.cos(droneAngle) * speed, vy: Math.sin(droneAngle) * speed,
+                    radius: 3, damage: damage * 0.35, pierce: false, color: '#00f3ff'
+                });
+            }
+        }
+
+        function createExplosion(x, y, color, count = 20) {
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const spd = Math.random() * 6 + 1.5;
+                particles.push({
+                    x: x, y: y,
+                    vx: Math.cos(angle) * spd, vy: Math.sin(angle) * spd,
+                    radius: Math.random() * 3 + 1, color: color, alpha: 1, decay: 0.02
+                });
+            }
+        }
+
+        function triggerEMP() {
+            if (!isOverlayOpen || gameState !== 'PLAYING' || player.bombs <= 0) return;
+            player.bombs--;
+            soundFX.playExplosion(true);
+            shakeTime = 20;
+            enemies.forEach((e) => { e.hp -= 250 * player.damageMultiplier; });
+            enemyBullets = [];
+        }
+
+        const PERKS = [
+            { name: 'FIRE RATE OVERCLOCK', desc: '+20% Firing Speed', icon: 'fa-bolt', apply: () => { player.fireRate *= 0.8; } },
+            { name: 'PLASMA DAMAGE', desc: '+25% Weapon Damage', icon: 'fa-fire', apply: () => { player.damageMultiplier *= 1.25; } },
+            { name: 'HULL REGEN & REPAIR', desc: 'Heals 40 HP & boosts auto-regen', icon: 'fa-heart-pulse', apply: () => { player.hp = Math.min(player.maxHp, player.hp + 40); player.regenRate += 0.015; } },
+            { name: 'SUPPORT DRONE', desc: 'Adds automated fire drone minion', icon: 'fa-robot', apply: () => { player.droneCount++; } },
+            { name: 'PIERCING BEAM', desc: 'Bullets pierce all targets', icon: 'fa-arrows-to-dot', apply: () => { player.piercing = true; } },
+            { name: 'TRIPLE CANNON', desc: 'Equips 3-way spread laser', icon: 'fa-network-wired', apply: () => { player.weaponType = 'TRIPLE'; } },
+            { name: 'HEAVY BEAM', desc: 'Equips high-damage beam shooter', icon: 'fa-wand-sparkles', apply: () => { player.weaponType = 'BEAM'; } }
+        ];
+
+        function addXP(amt) {
+            player.xp += amt;
+            if (player.xp >= player.nextXp) {
+                player.xp -= player.nextXp;
+                player.level++;
+                player.nextXp = Math.floor(player.nextXp * 1.35);
+                showUpgradeModal();
+            }
+            updateHUD();
+        }
+
+        function showUpgradeModal() {
+            gameState = 'UPGRADE';
+            soundFX.playPowerup();
+            const modal = document.getElementById('game-upgrade-modal');
+            const container = document.getElementById('game-upgrade-cards');
+            container.innerHTML = '';
+
+            const shuffled = [...PERKS].sort(() => 0.5 - Math.random()).slice(0, 3);
+            shuffled.forEach((p) => {
+                const card = document.createElement('button');
+                card.type = 'button';
+                card.className = 'bg-slate-900 hover:bg-slate-800 p-5 rounded-xl border border-slate-700 text-left flex flex-col justify-between cursor-pointer';
+                card.innerHTML = `
+                    <div>
+                        <div class="text-amber-400 text-xl mb-2"><i class="fas ${p.icon}"></i></div>
+                        <h4 class="font-bold text-white text-sm mb-1">${p.name}</h4>
+                        <p class="text-xs text-slate-300">${p.desc}</p>
+                    </div>
+                    <span class="mt-4 inline-block w-full py-2 bg-amber-400 text-slate-950 font-semibold rounded-lg text-xs text-center">EQUIP</span>
+                `;
+                card.addEventListener('click', () => {
+                    p.apply();
+                    modal.classList.add('hidden');
+                    gameState = 'PLAYING';
+                    updateHUD();
+                });
+                container.appendChild(card);
+            });
+            modal.classList.remove('hidden');
+        }
+
+        function update() {
+            if (!isOverlayOpen || gameState !== 'PLAYING') return;
+
+            gameTime++;
+            maintainContinuousEnemySpawn();
+
+            if (player.hp < player.maxHp) {
+                player.hp = Math.min(player.maxHp, player.hp + player.regenRate);
+            }
+
+            if (keys['KeyW'] || keys['ArrowUp']) player.y -= player.speed;
+            if (keys['KeyS'] || keys['ArrowDown']) player.y += player.speed;
+            if (keys['KeyA'] || keys['ArrowLeft']) player.x -= player.speed;
+            if (keys['KeyD'] || keys['ArrowRight']) player.x += player.speed;
+
+            player.x = Math.max(player.radius, Math.min(width - player.radius, player.x));
+            player.y = Math.max(player.radius, Math.min(height - player.radius, player.y));
+
+            if (autoShoot || mouse.isDown) firePlayerWeapon();
+
+            stars.forEach((s) => {
+                s.y += s.speed;
+                if (s.y > height) { s.y = 0; s.x = Math.random() * width; }
+            });
+
+            for (let i = bullets.length - 1; i >= 0; i--) {
+                const b = bullets[i];
+                b.x += b.vx;
+                b.y += b.vy;
+                if (b.x < -20 || b.x > width + 20 || b.y < -20 || b.y > height + 20) {
+                    bullets.splice(i, 1);
+                }
+            }
+
+            for (let i = enemyBullets.length - 1; i >= 0; i--) {
+                const eb = enemyBullets[i];
+                eb.x += eb.vx;
+                eb.y += eb.vy;
+
+                if (Math.hypot(eb.x - player.x, eb.y - player.y) < eb.radius + player.radius) {
+                    player.hp -= 15;
+                    soundFX.playHit();
+                    enemyBullets.splice(i, 1);
+                    if (player.hp <= 0) { gameOver(); return; }
+                    continue;
+                }
+
+                if (eb.x < -20 || eb.x > width + 20 || eb.y < -20 || eb.y > height + 20) {
+                    enemyBullets.splice(i, 1);
+                }
+            }
+
+            for (let i = enemies.length - 1; i >= 0; i--) {
+                const e = enemies[i];
+                e.update();
+
+                if (Math.hypot(e.x - player.x, e.y - player.y) < e.radius + player.radius) {
+                    player.hp -= 20;
+                    soundFX.playHit();
+                    createExplosion(e.x, e.y, e.color, 15);
+                    enemies.splice(i, 1);
+                    if (player.hp <= 0) { gameOver(); return; }
+                    continue;
+                }
+
+                for (let j = bullets.length - 1; j >= 0; j--) {
+                    const b = bullets[j];
+                    if (Math.hypot(e.x - b.x, e.y - b.y) < e.radius + b.radius) {
+                        e.hp -= b.damage;
+                        soundFX.playHit();
+                        createExplosion(b.x, b.y, b.color, 3);
+
+                        if (!b.pierce) bullets.splice(j, 1);
+
+                        if (e.hp <= 0) {
+                            soundFX.playExplosion(e.type === 'boss');
+                            createExplosion(e.x, e.y, e.color, e.type === 'boss' ? 70 : 20);
+                            score += e.scoreValue;
+                            totalKills++;
+                            addXP(e.type === 'boss' ? 150 : 25);
+                            enemies.splice(i, 1);
+                            break;
+                        }
+                    }
+                }
+            }
+
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+                p.alpha -= p.decay;
+                if (p.alpha <= 0) particles.splice(i, 1);
+            }
+
+            updateHUD();
+        }
+
+        function draw() {
+            if (!isOverlayOpen) return;
+            ctx.save();
+            if (shakeTime > 0) {
+                ctx.translate((Math.random() - 0.5) * 6, (Math.random() - 0.5) * 6);
+                shakeTime--;
+            }
+
+            ctx.fillStyle = '#090d16';
+            ctx.fillRect(0, 0, width, height);
+
+            stars.forEach((s) => {
+                ctx.fillStyle = s.color;
+                ctx.fillRect(s.x, s.y, s.size, s.size);
+            });
+
+            if (gameState !== 'START') {
+                particles.forEach((p) => {
+                    ctx.save();
+                    ctx.globalAlpha = Math.max(0, p.alpha);
+                    ctx.fillStyle = p.color;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                });
+
+                bullets.forEach((b) => {
+                    ctx.save();
+                    ctx.fillStyle = b.color;
+                    ctx.beginPath();
+                    ctx.arc(b.x, b.y, b.radius, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                });
+
+                enemyBullets.forEach((eb) => {
+                    ctx.save();
+                    ctx.fillStyle = eb.color;
+                    ctx.beginPath();
+                    ctx.arc(eb.x, eb.y, eb.radius, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                });
+
+                enemies.forEach((e) => e.draw());
+
+                if (player.hp > 0) {
+                    ctx.save();
+                    ctx.translate(player.x, player.y);
+                    const angle = Math.atan2(mouse.y - player.y, mouse.x - player.x);
+                    ctx.rotate(angle);
+
+                    ctx.strokeStyle = '#22d3ee';
+                    ctx.lineWidth = 2.5;
+
+                    ctx.beginPath();
+                    ctx.moveTo(player.radius + 4, 0);
+                    ctx.lineTo(-player.radius, -player.radius * 0.7);
+                    ctx.lineTo(-player.radius * 0.4, 0);
+                    ctx.lineTo(-player.radius, player.radius * 0.7);
+                    ctx.closePath();
+                    ctx.stroke();
+
+                    ctx.restore();
+                }
+            }
+
+            ctx.restore();
+        }
+
+        function gameLoop() {
+            if (!isOverlayOpen) return;
+            update();
+            draw();
+            loopRequestId = requestAnimationFrame(gameLoop);
+        }
+
+        function updateHUD() {
+            document.getElementById('hud-hp-text').innerText = `${Math.max(0, Math.ceil(player.hp))} / ${player.maxHp}`;
+            document.getElementById('hud-hp-bar').style.width = `${Math.max(0, (player.hp / player.maxHp) * 100)}%`;
+            document.getElementById('hud-score').innerText = score.toString().padStart(6, '0');
+            document.getElementById('hud-highscore').innerText = highScore;
+            document.getElementById('hud-level').innerText = player.level;
+            document.getElementById('hud-xp-text').innerText = `${player.xp} / ${player.nextXp} XP`;
+            document.getElementById('hud-xp-bar').style.width = `${Math.min(100, (player.xp / player.nextXp) * 100)}%`;
+        }
+
+        function togglePause() {
+            if (!isOverlayOpen) return;
+            if (gameState === 'PLAYING') {
+                gameState = 'PAUSED';
+                document.getElementById('game-pause-menu').classList.remove('hidden');
+            } else if (gameState === 'PAUSED') {
+                gameState = 'PLAYING';
+                document.getElementById('game-pause-menu').classList.add('hidden');
+            }
+        }
+
+        function resetGame() {
+            score = 0;
+            gameTime = 0;
+            totalKills = 0;
+            miniBossSpawnTimer = 0;
+            bullets = [];
+            enemyBullets = [];
+            enemies = [];
+            particles = [];
+
+            player.x = width / 2;
+            player.y = height / 2;
+            player.hp = 100;
+            player.maxHp = 100;
+            player.level = 1;
+            player.xp = 0;
+            player.nextXp = 100;
+            player.fireRate = 130;
+            player.weaponType = 'PULSE';
+            player.damageMultiplier = 1.0;
+            player.droneCount = 0;
+            player.piercing = false;
+            player.bombs = 2;
+
+            mouse.x = player.x + 120;
+            mouse.y = player.y;
+            updateHUD();
+        }
+
+        function gameOver() {
+            gameState = 'GAMEOVER';
+            soundFX.playExplosion(true);
+            if (score > highScore) {
+                highScore = score;
+                localStorage.setItem('neon_apex_hi_stream', String(highScore));
+            }
+
+            document.getElementById('go-final-score').innerText = score;
+            document.getElementById('go-final-kills').innerText = totalKills;
+            document.getElementById('game-over-modal').classList.remove('hidden');
+            updateHUD();
+        }
+
+        function openGameOverlay() {
+            mobileMenu.classList.add('hidden');
+            gameOverlay.classList.remove('hidden');
+            gameOverlay.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            isOverlayOpen = true;
+
+            resizeCanvas();
+            initStars();
+            resetGame();
+            gameState = 'START';
+
+            document.getElementById('game-start-menu').classList.remove('hidden');
+            document.getElementById('game-pause-menu').classList.add('hidden');
+            document.getElementById('game-upgrade-modal').classList.add('hidden');
+            document.getElementById('game-over-modal').classList.add('hidden');
+            document.getElementById('game-hud').classList.add('hidden');
+
+            if (loopRequestId) cancelAnimationFrame(loopRequestId);
+            loopRequestId = requestAnimationFrame(gameLoop);
+        }
+
+        function closeGameOverlay() {
+            isOverlayOpen = false;
+            gameState = 'START';
+            if (loopRequestId) {
+                cancelAnimationFrame(loopRequestId);
+                loopRequestId = null;
+            }
+            gameOverlay.classList.add('hidden');
+            gameOverlay.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('game-start-btn').addEventListener('click', () => {
+            soundFX.init();
+            document.getElementById('game-start-menu').classList.add('hidden');
+            document.getElementById('game-hud').classList.remove('hidden');
+            resetGame();
+            gameState = 'PLAYING';
+        });
+
+        document.getElementById('game-autofire-btn').addEventListener('click', () => {
+            autoShoot = !autoShoot;
+            document.getElementById('game-autofire-btn').innerText = `AUTO-SHOOT: ${autoShoot ? 'ON' : 'OFF'}`;
+        });
+
+        document.getElementById('game-pause-btn').addEventListener('click', togglePause);
+        document.getElementById('game-resume-btn').addEventListener('click', togglePause);
+        document.getElementById('game-restart-btn').addEventListener('click', () => {
+            document.getElementById('game-pause-menu').classList.add('hidden');
+            resetGame();
+            gameState = 'PLAYING';
+        });
+
+        document.getElementById('game-play-again-btn').addEventListener('click', () => {
+            document.getElementById('game-over-modal').classList.add('hidden');
+            resetGame();
+            gameState = 'PLAYING';
+        });
+
+        document.getElementById('game-touch-emp-btn').addEventListener('click', triggerEMP);
+
+        document.getElementById('game-audio-btn').addEventListener('click', () => {
+            soundFX.init();
+            soundFX.enabled = !soundFX.enabled;
+            document.getElementById('game-audio-label').innerText = `AUDIO: ${soundFX.enabled ? 'ON' : 'OFF'}`;
+            document.getElementById('game-audio-icon').className = soundFX.enabled ? 'fas fa-volume-high' : 'fas fa-volume-xmark';
+        });
+    </script>
+</body>
+</html>
